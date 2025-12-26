@@ -1,0 +1,434 @@
+Economic Journal|https://ideas.repec.org/s/oup/econjl.html
+Economic Journal|https://ideas.repec.org/s/wly/econjl.html
+Economic Journal|https://ideas.repec.org/s/ecj/econjl.html
+American Economic Review|https://ideas.repec.org/s/aea/aecrev.html
+Journal of Political Economy|https://ideas.repec.org/s/ucp/jpolec.html
+Quarterly Journal of Economics|https://ideas.repec.org/s/oup/qjecon.html
+Review of Economic Studies|https://ideas.repec.org/s/oup/restud.html
+American Economic Journal: Applied Economics|https://ideas.repec.org/s/aea/aejapp.html
+American Economic Journal: Macroeconomics|https://ideas.repec.org/s/aea/aejmac.html
+Biometrika|https://ideas.repec.org/s/oup/biomet.html
+International Economic Review|https://ideas.repec.org/s/ier/iecrev.html
+International Economic Review|https://ideas.repec.org/s/wly/iecrev.html
+Journal of Business and Economic Statistics|https://ideas.repec.org/s/taf/jnlbes.html
+Journal of Business and Economic Statistics|https://ideas.repec.org/s/bes/jnlbes.html
+Journal of Econometrics|https://ideas.repec.org/s/eee/econom.html
+Journal of Economic Literature|https://ideas.repec.org/s/aea/jeclit.html
+Journal of Economic Perspectives|https://ideas.repec.org/s/aea/jecper.html
+Journal of Economic Theory|https://ideas.repec.org/s/eee/jetheo.html
+Journal of International Economics|https://ideas.repec.org/s/eee/inecon.html
+Journal of Labor Economics|https://ideas.repec.org/s/ucp/jlabec.html
+Journal of Monetary Economics|https://ideas.repec.org/s/eee/moneco.html
+Journal of the American Statistical Association|https://ideas.repec.org/s/bes/jnlasa.html
+Journal of the American Statistical Association|https://ideas.repec.org/s/taf/jnlasa.html
+Journal of the European Economic Association|https://ideas.repec.org/s/tpr/jeurec.html
+Journal of the European Economic Association|https://ideas.repec.org/s/bla/jeurec.html
+Journal of the European Economic Association|https://ideas.repec.org/s/oup/jeurec.html
+Econometrica|https://ideas.repec.org/s/ecm/emetrp.html
+Econometrica|https://ideas.repec.org/s/wly/emetrp.html
+Journal of the Royal Statistical Society. Series B: Statistical Methodology|https://ideas.repec.org/s/bla/jorssb.html
+Quantitative Economics|https://ideas.repec.org/s/wly/quante.html
+RAND Journal of Economics|https://ideas.repec.org/s/rje/randje.html
+RAND Journal of Economics|https://ideas.repec.org/s/bla/randje.html
+Review of Economics and Statistics|https://ideas.repec.org/s/tpr/restat.html
+Theoretical Economics|https://ideas.repec.org/s/the/publsh.html
+American Economic Journal: Economic Policy|https://ideas.repec.org/s/aea/aejpol.html
+American Economic Journal: Microeconomics|https://ideas.repec.org/s/aea/aejmic.html
+American Economic Review: Insights|https://ideas.repec.org/s/aea/aerins.html
+American Journal of Agricultural Economics|https://ideas.repec.org/s/oup/ajagec.html
+American Journal of Agricultural Economics|https://ideas.repec.org/s/wly/ajagec.html
+Annual Review of Economics|https://ideas.repec.org/s/anr/reveco.html
+Brookings Papers on Economic Activity|https://ideas.repec.org/s/bin/bpeajo.html
+Cambridge Journal of Economics|https://ideas.repec.org/s/oup/cambje.html
+Canadian Journal of Economics|https://ideas.repec.org/s/cje/issued.html
+Ecological Economics|https://ideas.repec.org/s/eee/ecolec.html
+Econometric Reviews|https://ideas.repec.org/s/taf/emetrv.html
+Econometrics Journal|https://ideas.repec.org/s/ect/emjrnl.html
+Econometrics Journal|https://ideas.repec.org/s/wly/emjrnl.html
+Econometrics Journal|https://ideas.repec.org/s/oup/emjrnl.html
+Economic Development and Cultural Change|https://ideas.repec.org/s/ucp/ecdecc.html
+Economic Inquiry|https://ideas.repec.org/s/oup/ecinqu.html
+Economic Inquiry|https://ideas.repec.org/s/bla/ecinqu.html
+Economic Policy|https://ideas.repec.org/s/oup/ecpoli.html
+Economic Theory|https://ideas.repec.org/s/spr/joecth.html
+Quantitative Economics|https://ideas.repec.org/s/ecm/quante.html
+Economics Letters|https://ideas.repec.org/s/eee/ecolet.html
+Energy Economics|https://ideas.repec.org/s/eee/eneeco.html
+Environmental and Resource Economics|https://ideas.repec.org/s/kap/enreec.html
+European Economic Review|https://ideas.repec.org/s/eee/eecrev.html
+European Review of Agricultural Economics|https://ideas.repec.org/s/oup/erevae.html
+Experimental Economics|https://ideas.repec.org/s/kap/expeco.html
+Games and Economic Behavior|https://ideas.repec.org/s/eee/gamebe.html
+Health Economics|https://ideas.repec.org/s/wly/hlthec.html
+IMF Economic Review|https://ideas.repec.org/s/pal/imfecr.html
+International Journal of Industrial Organization|https://ideas.repec.org/s/eee/indorg.html
+International Statistical Review|https://ideas.repec.org/s/bla/istatr.html
+Journal of Agricultural Economics|https://ideas.repec.org/s/bla/jageco.html
+Journal of Applied Econometrics|https://ideas.repec.org/s/wly/japmet.html
+Journal of Applied Econometrics|https://ideas.repec.org/s/jae/japmet.html
+Journal of Comparative Economics|https://ideas.repec.org/s/eee/jcecon.html
+Journal of Development Economics|https://ideas.repec.org/s/eee/deveco.html
+Journal of Economic Behavior and Organization|https://ideas.repec.org/s/eee/jeborg.html
+Journal of Economic Dynamics and Control|https://ideas.repec.org/s/eee/dyncon.html
+Journal of Economic Growth|https://ideas.repec.org/s/kap/jecgro.html
+Journal of Environmental Economics and Management|https://ideas.repec.org/s/eee/jeeman.html
+Journal of Health Economics|https://ideas.repec.org/s/eee/jhecon.html
+Journal of Human Capital|https://ideas.repec.org/s/ucp/jhucap.html
+Journal of Human Resources|https://ideas.repec.org/s/uwp/jhriss.html
+Journal of Industrial Economics|https://ideas.repec.org/s/bla/jindec.html
+Journal of Institutional Economics|https://ideas.repec.org/s/cup/jinsec.html
+Journal of Law and Economics|https://ideas.repec.org/s/ucp/jlawec.html
+Journal of Law, Economics, and Organization|https://ideas.repec.org/s/oup/jleorg.html
+Journal of Legal Studies|https://ideas.repec.org/s/ucp/jlstud.html
+Journal of Mathematical Economics|https://ideas.repec.org/s/eee/mateco.html
+Journal of Multivariate Analysis|https://ideas.repec.org/s/eee/jmvana.html
+Journal of Population Economics|https://ideas.repec.org/s/spr/jopoec.html
+Journal of Public Economics|https://ideas.repec.org/s/eee/pubeco.html
+Journal of Risk and Uncertainty|https://ideas.repec.org/s/kap/jrisku.html
+Journal of the Association of Environmental and Resource Economists|https://ideas.repec.org/s/ucp/jaerec.html
+Journal of the Royal Statistical Society. Series A: Statistics in Society|https://ideas.repec.org/s/bla/jorssa.html
+Journal of the Royal Statistical Society. Series C: Applied Statistics|https://ideas.repec.org/s/bla/jorssc.html
+Journal of Time Series Analysis|https://ideas.repec.org/s/bla/jtsera.html
+Journal of Urban Economics|https://ideas.repec.org/s/eee/juecon.html
+Labour Economics|https://ideas.repec.org/s/eee/labeco.html
+Land Economics|https://ideas.repec.org/s/uwp/landec.html
+Oxford Bulletin of Economics and Statistics|https://ideas.repec.org/s/bla/obuest.html
+Oxford Economic Papers|https://ideas.repec.org/s/oup/oxecpp.html
+Public Choice|https://ideas.repec.org/s/kap/pubcho.html
+Real Estate Economics|https://ideas.repec.org/s/bla/reesec.html
+Review of Economic Dynamics|https://ideas.repec.org/s/red/issued.html
+Review of Income and Wealth|https://ideas.repec.org/s/bla/revinw.html
+Scandinavian Journal of Economics|https://ideas.repec.org/s/bla/scandj.html
+Scandinavian Journal of Statistics|https://ideas.repec.org/s/bla/scjsta.html
+Social Choice and Welfare|https://ideas.repec.org/s/spr/sochwe.html
+World Bank Economic Review|https://ideas.repec.org/s/oup/wbecrv.html
+Agricultural Economics (United Kingdom)|https://ideas.repec.org/s/eee/agecon.html
+Agricultural Economics (United Kingdom)|https://ideas.repec.org/s/bla/agecon.html
+Agricultural Economics (United Kingdom)|https://ideas.repec.org/s/caa/jnlage.html
+American Journal of Health Economics|https://ideas.repec.org/s/tpr/amjhec.html
+American Journal of Health Economics|https://ideas.repec.org/s/ucp/amjhec.html
+American Law and Economics Review|https://ideas.repec.org/s/oup/amlawe.html
+Annals of Economics and Finance|https://ideas.repec.org/s/cuf/journl.html
+Annals of Public and Cooperative Economics|https://ideas.repec.org/s/bla/annpce.html
+Annual Review of Resource Economics|https://ideas.repec.org/s/anr/reseco.html
+Applied Economic Perspectives and Policy|https://ideas.repec.org/s/oup/apecpp.html
+Applied Economic Perspectives and Policy|https://ideas.repec.org/s/wly/apecpp.html
+
+
+Applied Economics|https://ideas.repec.org/s/taf/applec.html
+Australian Journal of Agricultural and Resource Economics|https://ideas.repec.org/s/bla/ajarec.html
+Australian Journal of Agricultural and Resource Economics|https://ideas.repec.org/s/ags/aareaj.html
+B.E. Journal of Economic Analysis and Policy|https://ideas.repec.org/s/bpj/bejeap.html
+B.E. Journal of Macroeconomics|https://ideas.repec.org/s/bpj/bejmac.html
+B.E. Journal of Theoretical Economics|https://ideas.repec.org/s/bpj/bejtec.html
+Bulletin of Economic Research|https://ideas.repec.org/s/bla/buecrs.html
+Canadian Journal of Agricultural Economics|https://ideas.repec.org/s/bla/canjag.html
+CESifo Economic Studies|https://ideas.repec.org/s/oup/cesifo.html
+China Economic Review|https://ideas.repec.org/s/eee/chieco.html
+Computational Statistics|https://ideas.repec.org/s/spr/compst.html
+Contemporary Economic Policy|https://ideas.repec.org/s/bla/coecpo.html
+Contributions to Political Economy|https://ideas.repec.org/s/oup/copoec.html
+Defence and Peace Economics|https://ideas.repec.org/s/taf/defpea.html
+Economic Modelling|https://ideas.repec.org/s/eee/ecmode.html
+Economic Record|https://ideas.repec.org/s/bla/ecorec.html
+Economic Systems|https://ideas.repec.org/s/eee/ecosys.html
+Economic Systems Research|https://ideas.repec.org/s/taf/ecsysr.html
+Economic Theory Bulletin|https://ideas.repec.org/s/spr/etbull.html
+Economics and Human Biology|https://ideas.repec.org/s/eee/ehbiol.html
+Economics and Philosophy|https://ideas.repec.org/s/cup/ecnphi.html
+Economics and Politics|https://ideas.repec.org/s/bla/ecopol.html
+Economics of Education Review|https://ideas.repec.org/s/eee/ecoedu.html
+Economics of Innovation and New Technology|https://ideas.repec.org/s/taf/ecinnt.html
+Economics of Transition and Institutional Change|https://ideas.repec.org/s/wly/ectrin.html
+Empirical Economics|https://ideas.repec.org/s/spr/empeco.html
+Environment and Development Economics|https://ideas.repec.org/s/cup/endeec.html
+European Journal of Health Economics|https://ideas.repec.org/s/spr/eujhec.html
+European Journal of Political Economy|https://ideas.repec.org/s/eee/poleco.html
+Fiscal Studies|https://ideas.repec.org/s/ifs/fistud.html
+Fiscal Studies|https://ideas.repec.org/s/wly/fistud.html
+GENEVA Risk and Insurance Review|https://ideas.repec.org/s/pal/genrir.html
+German Economic Review|https://ideas.repec.org/s/bla/germec.html
+German Economic Review|https://ideas.repec.org/s/bpj/germec.html
+History of Political Economy|https://ideas.repec.org/s/hop/hopeec.html
+Information Economics and Policy|https://ideas.repec.org/s/eee/iepoli.html
+International Journal of Economic Theory|https://ideas.repec.org/s/bla/ijethy.html
+International Journal of Game Theory|https://ideas.repec.org/s/spr/jogath.html
+International Journal of Health Economics and Management|https://ideas.repec.org/s/kap/ijhcfe.html
+International Journal of the Economics of Business|https://ideas.repec.org/s/taf/ijecbs.html
+International Review of Economics and Finance|https://ideas.repec.org/s/eee/reveco.html
+International Review of Environmental and Resource Economics|https://ideas.repec.org/s/now/jirere.html
+International Review of Law and Economics|https://ideas.repec.org/s/eee/irlaec.html
+Journal of African Economies|https://ideas.repec.org/s/oup/jafrec.html
+Journal of Agricultural and Resource Economics|https://ideas.repec.org/s/ags/jlaare.html
+Journal of Applied Statistics|https://ideas.repec.org/s/taf/japsta.html
+Journal of Behavioral and Experimental Economics|https://ideas.repec.org/s/eee/soceco.html
+ournal of Business Economics|https://ideas.repec.org/s/spr/jbecon.html
+Journal of Cultural Economics|https://ideas.repec.org/s/kap/jculte.html
+Journal of Economic Inequality|https://ideas.repec.org/s/kap/jecinq.html
+Journal of Economic Inequality|https://ideas.repec.org/s/spr/joecin.html
+Journal of Economic Issues｜https://ideas.repec.org/s/mes/jeciss.html
+Journal of Economic Methodology|https://ideas.repec.org/s/taf/jecmet.html
+Journal of Economic Studies|https://ideas.repec.org/s/eme/jespps.html
+Journal of Economic Surveys|https://ideas.repec.org/s/bla/jecsur.html
+
+
+
+Journal of Evolutionary Economics|https://ideas.repec.org/s/spr/joevec.html
+Journal of Family and Economic Issues|https://ideas.repec.org/s/kap/jfamec.html
+Journal of Forest Economics|https://ideas.repec.org/s/eee/foreco.html
+Journal of Forest Economics|https://ideas.repec.org/s/now/jnljfe.html
+Journal of Housing Economics|https://ideas.repec.org/s/eee/jhouse.html
+Journal of Industry, Competition and Trade|https://ideas.repec.org/s/kap/jincot.html
+Journal of Institutional and Theoretical Economics|https://ideas.repec.org/s/mhr/jinste.html
+Journal of International Development|https://ideas.repec.org/s/wly/jintdv.html
+Journal of Macroeconomics|https://ideas.repec.org/s/eee/jmacro.html
+Journal of Nonparametric Statistics|https://ideas.repec.org/s/taf/gnstxx.html
+Journal of Policy Modeling|https://ideas.repec.org/s/eee/jpolmo.html
+Journal of Post Keynesian Economics|https://ideas.repec.org/s/mes/postke.html
+Journal of Productivity Analysis|https://ideas.repec.org/s/kap/jproda.html
+Journal of Public Economic Theory|https://ideas.repec.org/s/bla/jpbect.html
+Journal of Regulatory Economics|https://ideas.repec.org/s/kap/regeco.html
+Journal of the Economics of Ageing|https://ideas.repec.org/s/eee/joecag.html
+Journal of the Japanese and International Economies|https://ideas.repec.org/s/eee/jjieco.html
+Journal of Time Series Econometrics|https://ideas.repec.org/s/bpj/jtsmet.html
+Macroeconomic Dynamics|https://ideas.repec.org/s/cup/macdyn.html
+Managerial and Decision Economics|https://ideas.repec.org/s/wly/mgtdec.html
+Manchester School|https://ideas.repec.org/s/bla/manchs.html
+Mathematical Social Sciences|https://ideas.repec.org/s/eee/matsoc.html
+National Tax Journal|https://ideas.repec.org/s/ntj/journl.html
+National Tax Journal|https://ideas.repec.org/s/ucp/nattax.html
+Networks and Spatial Economics|https://ideas.repec.org/s/kap/netspa.html
+North American Journal of Economics and Finance|https://ideas.repec.org/s/eee/ecofin.html
+Open Economies Review|https://ideas.repec.org/s/kap/openec.html
+
+
+Oxford Development Studies|https://ideas.repec.org/s/taf/oxdevs.html
+Oxford Review of Economic Policy|https://ideas.repec.org/s/oup/oxford.html
+Pacific Economic Review|https://ideas.repec.org/s/bla/pacecr.html
+PharmacoEconomics|https://ideas.repec.org/s/spr/pharme.html
+Quarterly Review of Economics and Finance|https://ideas.repec.org/s/eee/quaeco.html
+Rationality and Society|https://ideas.repec.org/s/sae/ratsoc.html
+Resource and Energy Economics|https://ideas.repec.org/s/eee/resene.html
+Resources Policy|https://ideas.repec.org/s/eee/jrpoli.html
+Review of Behavioral Economics|https://ideas.repec.org/s/now/jnlrbe.html
+Review of Development Economics|https://ideas.repec.org/s/bla/rdevec.html
+Review of Economic Design|https://ideas.repec.org/s/spr/reecde.html
+Review of Economics of the Household|https://ideas.repec.org/s/kap/reveho.html
+Review of Environmental Economics and Policy|https://ideas.repec.org/s/oup/renvpo.html
+Review of Environmental Economics and Policy|https://ideas.repec.org/s/ucp/renvpo.html
+Review of Industrial Organization|https://ideas.repec.org/s/kap/revind.html
+
+
+Review of International Economics|https://ideas.repec.org/s/bla/reviec.html
+Review of Network Economics|https://ideas.repec.org/s/bpj/rneart.html
+Review of Political Economy|https://ideas.repec.org/s/taf/revpoe.html
+
+Scottish Journal of Political Economy|https://ideas.repec.org/s/bla/scotjp.html
+Southern Economic Journal|https://ideas.repec.org/s/wly/soecon.html
+Spatial Economic Analysis|https://ideas.repec.org/s/taf/specan.html
+Stata Journal|https://ideas.repec.org/s/tsj/stataj.html
+Statistics and Probability Letters|https://ideas.repec.org/s/eee/stapro.html
+Studies in Nonlinear Dynamics and Econometrics|https://ideas.repec.org/s/bpj/sndecm.html
+World Bank Research Observer|https://ideas.repec.org/s/oup/wbrobs.html
+World Economy|https://ideas.repec.org/s/bla/worlde.html
+
+Advances in Decision Sciences|https://ideas.repec.org/s/aag/wpaper.html
+Agrekon|https://ideas.repec.org/s/ags/agreko.html
+Agrekon|https://ideas.repec.org/s/taf/ragrxx.html
+Agricultural and Resource Economics Review|https://ideas.repec.org/s/ags/arerjl.html
+Agricultural and Resource Economics Review|https://ideas.repec.org/s/cup/agrerw.html
+Annals of Economics and Statistics|https://ideas.repec.org/s/adr/anecst.html
+Applied Economic Analysis|https://ideas.repec.org/s/eme/aeapps.html
+Applied Economics Letters|https://ideas.repec.org/s/taf/apeclt.html
+Applied Health Economics and Heath Policy|https://ideas.repec.org/s/spr/aphecp.html
+Asian Economic Journal|https://ideas.repec.org/s/bla/asiaec.html
+Asian Economic Papers|https://ideas.repec.org/s/tpr/asiaec.html
+Atlantic Economic Journal|https://ideas.repec.org/s/kap/atlecj.html
+Australian Economic Papers|https://ideas.repec.org/s/bla/ausecp.html
+Australian Economic Review|https://ideas.repec.org/s/bla/ausecr.html
+Baltic Journal of Economics|https://ideas.repec.org/s/bic/journl.html
+Behavioural Public Policy|https://ideas.repec.org/s/cup/bpubpo.html
+Bulletin of Indonesian Economic Studies|https://ideas.repec.org/s/taf/bindes.html
+Business Economics|https://ideas.repec.org/s/pal/buseco.html
+China Agricultural Economic Review|https://ideas.repec.org/s/eme/caerpp.html
+China and World Economy|https://ideas.repec.org/s/bla/chinae.html
+China Economic Journal|https://ideas.repec.org/s/taf/rcejxx.html
+Cogent Economics and Finance|https://ideas.repec.org/s/taf/oaefxx.html
+Comparative Economic Studies|https://ideas.repec.org/s/pal/compes.html
+Computational Economics|https://ideas.repec.org/s/kap/compec.html
+Constitutional Political Economy|https://ideas.repec.org/s/kap/copoec.html
+Contemporary Economics|https://ideas.repec.org/s/wyz/journl.html
+Credit and Capital Markets|https://ideas.repec.org/s/dah/aeqccm.html
+De Economist|https://ideas.repec.org/s/kap/decono.html
+Decisions in Economics and Finance|https://ideas.repec.org/s/spr/decfin.html
+Dynamic Games and Applications|https://ideas.repec.org/s/spr/dyngam.html
+Eastern Economic Journal|https://ideas.repec.org/s/eej/eeconj.html
+Eastern Economic Journal|https://ideas.repec.org/s/pal/easeco.html
+Eastern European Economics|https://ideas.repec.org/s/mes/eaeuec.html
+Econometrics|https://ideas.repec.org/s/gam/jecnmx.html
+EconomiA|https://ideas.repec.org/s/eme/econpp.html
+Economia Agraria y Recursos Naturales – Agricultural and Resource Economics|https://ideas.repec.org/s/ags/earnsa.html
+Economic Analysis and Policy|https://ideas.repec.org/s/eee/ecanpo.html
+Economic and Social Review|https://ideas.repec.org/s/eso/journl.html
+Economic Change and Restructuring|https://ideas.repec.org/s/kap/ecopln.html
+Economic Issues|https://ideas.repec.org/s/eis/articl.html
+Economic Notes|https://ideas.repec.org/s/bla/ecnote.html
+Economic Research-Ekonomska Istraživanja|https://ideas.repec.org/s/taf/reroxx.html
+Economics and Business Letters|https://ideas.repec.org/s/ove/journl.html
+Economics and Sociology|https://ideas.repec.org/s/nos/regioe.html
+Economics of Energy and Environmental Policy|https://ideas.repec.org/s/aen/eeepjl.html
+Economics of Governance|https://ideas.repec.org/s/spr/ecogov.html
+Economics of Transportation|https://ideas.repec.org/s/eee/ecotra.html
+Economies|https://ideas.repec.org/s/gam/jecomi.html
+Economists' Voice|https://ideas.repec.org/s/bpj/evoice.html
+Education Economics|https://ideas.repec.org/s/taf/edecon.html
+Ekonomicheskaya Politika / Economic Policy|https://ideas.repec.org/s/rnp/ecopol.html
+Ekonomista|https://ideas.repec.org/s/aoq/ekonom.html
+Empirica|https://ideas.repec.org/s/kap/empiri.html
+Environmental Economics and Policy Studies|https://ideas.repec.org/s/spr/envpol.html
+Eurasian Economic Review|https://ideas.repec.org/s/spr/eurase.html
+European Journal of Economics and Economic Policies: Intervention|https://ideas.repec.org/s/elg/ejeepi.html
+European Journal of Law and Economics|https://ideas.repec.org/s/kap/ejlwec.html
+FinanzArchiv|https://ideas.repec.org/s/mhr/finarc.html
+Forum for Health Economics and Policy|https://ideas.repec.org/s/bpj/fhecpo.html
+Foundations and Trends in Econometrics|https://ideas.repec.org/s/now/fnteco.html
+Games|https://ideas.repec.org/s/gam/jgames.html
+Global Economic Review|https://ideas.repec.org/s/taf/glecrv.html
+Global Economy Journal|https://ideas.repec.org/s/bpj/glecon.html
+Global Economy Journal|https://ideas.repec.org/s/wsi/gejxxx.html
+
+
+Global Journal of Emerging Market Economies|https://ideas.repec.org/s/emf/journl.html
+Global Journal of Emerging Market Economies|https://ideas.repec.org/s/sae/emeeco.html
+Hacienda Pública Española / Review of Public Economics|https://ideas.repec.org/s/hpe/journl.html
+Interdisciplinary Journal of Economics and Business Law
+Intereconomics|https://ideas.repec.org/s/vrs/intere.html
+Intereconomics|https://ideas.repec.org/s/spr/intere.html
+Intereconomics|https://ideas.repec.org/s/zbw/inteco.html
+International Advances in Economic Research|https://ideas.repec.org/s/kap/iaecre.html
+International Economic Journal|https://ideas.repec.org/s/taf/intecj.html
+International Economics|https://ideas.repec.org/s/cii/cepiie.html
+International Economics|https://ideas.repec.org/s/eee/inteco.html
+International Economics|https://ideas.repec.org/s/ann/inecon.html
+International Game Theory Review|https://ideas.repec.org/s/wsi/igtrxx.html
+International Journal of Computational Economics and Econometrics|https://ideas.repec.org/s/ids/ijcome.html
+
+International Journal of Happiness and Development|https://ideas.repec.org/s/ids/ijhdev.html
+International Journal of Political Economy|https://ideas.repec.org/s/mes/ijpoec.html
+International Journal of Social Economics|https://ideas.repec.org/s/eme/ijsepp.html
+International Review of Applied Economics|https://ideas.repec.org/s/taf/irapec.html
+
+Japan and the World Economy|https://ideas.repec.org/s/eee/japwor.html
+Japanese Economic Review|https://ideas.repec.org/s/bla/jecrev.html
+Japanese Economic Review|https://ideas.repec.org/s/spr/jecrev.html
+
+Journal for Labour Market Research|https://ideas.repec.org/s/iab/iabjlr.html
+
+Journal of Agricultural & Applied Economics|https://ideas.repec.org/s/ags/joaaec.html
+Journal of Agricultural & Applied Economics|https://ideas.repec.org/s/cup/jagaec.html
+Journal of Agricultural and Food Industrial Organization|https://ideas.repec.org/s/bpj/bjafio.html
+
+Journal of Air Transport Management|https://ideas.repec.org/s/eee/jaitra.html
+
+Journal of Applied Economics|https://ideas.repec.org/s/cem/jaecon.html
+Journal of Applied Economics|https://ideas.repec.org/s/ags/jaecon.html
+Journal of Applied Economics|https://ideas.repec.org/s/taf/recsxx.html
+Journal of Asian Economics|https://ideas.repec.org/s/eee/asieco.html
+
+Journal of Bioeconomics|https://ideas.repec.org/s/kap/jbioec.html
+Journal of Choice Modelling|https://ideas.repec.org/s/eee/eejocm.html
+Journal of Competition Law & Economics|https://ideas.repec.org/s/oup/jcomle.html
+Journal of Developing Areas|https://ideas.repec.org/s/jda/journl.html
+Journal of Econometric Methods|https://ideas.repec.org/s/bpj/jecome.html
+Journal of Economic and Administrative Sciences|https://ideas.repec.org/s/eme/jeaspp.html
+
+Journal of Economic Asymmetries|https://ideas.repec.org/s/eee/joecas.html
+
+Journal of Economic Education|https://ideas.repec.org/s/taf/jeduce.html
+Journal of Economic Integration|https://ideas.repec.org/s/ris/integr.html
+Journal of Economic Interaction and Coordination|https://ideas.repec.org/s/spr/jeicoo.html
+
+Journal of Economic Policy Reform|https://ideas.repec.org/s/taf/jecprf.html
+Journal of Economic Policy Reform|https://ideas.repec.org/s/taf/jpolrf.html
+Journal of Gambling Business and Economics|https://ideas.repec.org/s/buc/jgbeco.html
+Journal of Income Distribution|https://ideas.repec.org/s/jid/journl.html
+Journal of Industrial and Business Economics|https://ideas.repec.org/s/spr/epolin.html
+Journal of Interdisciplinary Economics|https://ideas.repec.org/s/sae/jinter.html
+
+Journal of International Trade and Economic Development|https://ideas.repec.org/s/taf/jitecd.html
+Journal of Mechanism and Institution Design|https://ideas.repec.org/s/jmi/articl.html
+Journal of Media Economics|https://ideas.repec.org/s/taf/jmedec.html
+Journal of the Asia Pacific Economy|https://ideas.repec.org/s/taf/rjapxx.html
+Journal of the Economic Science Association|https://ideas.repec.org/s/spr/jesaex.html
+
+Man and the Economy|https://ideas.repec.org/s/bpj/maneco.html
+Metroeconomica|https://ideas.repec.org/s/bla/metroe.html
+Mineral Economics|https://ideas.repec.org/s/spr/minecn.html
+Montenegrin Journal of Economics|https://ideas.repec.org/s/mje/mjejnl.html
+National Institute Economic Review|https://ideas.repec.org/s/sae/niesru.html
+National Institute Economic Review|https://ideas.repec.org/s/cup/nierev.html
+
+
+New Zealand Economic Papers|https://ideas.repec.org/s/taf/nzecpp.html
+Peace Economics, Peace Science and Public Policy|https://ideas.repec.org/s/bpj/pepspp.html
+Portuguese Economic Journal|https://ideas.repec.org/s/spr/portec.html
+Post-Communist Economies|https://ideas.repec.org/s/taf/pocoec.html
+PSL Quarterly Review|https://ideas.repec.org/s/psl/pslqrr.html
+
+
+
+Research in Economics|https://ideas.repec.org/s/eee/reecon.html
+Research in Transportation Economics|https://ideas.repec.org/s/eee/retrec.html
+Review of Austrian Economics|https://ideas.repec.org/s/kap/revaec.html
+Review of Economic Analysis|https://ideas.repec.org/s/ren/journl.html
+Review of Economics and Political Science|https://ideas.repec.org/s/eme/repspp.html
+Review of Financial Economics|https://ideas.repec.org/s/eee/revfin.html
+Review of Financial Economics|https://ideas.repec.org/s/wly/revfec.html
+Review of Radical Political Economics|https://ideas.repec.org/s/sae/reorpe.html
+Russian Journal of Economics|https://ideas.repec.org/s/eee/rujoec.html
+Russian Journal of Economics|https://ideas.repec.org/s/arh/jrujec.html
+
+South African Journal of Economic and Management Sciences|https://ideas.repec.org/s/pre/journl.html
+South African Journal of Economics|https://ideas.repec.org/s/bla/sajeco.html
+South Asia Economic Journal|https://ideas.repec.org/s/sae/soueco.html
+
+Strategic Behavior and the Environment|https://ideas.repec.org/s/now/jnlsbe.html
+Studies in Agricultural Economics|https://ideas.repec.org/s/ags/stagec.html
+Studies in Economics and Finance|https://ideas.repec.org/s/eme/sefpps.html
+Studies in Microeconomics|https://ideas.repec.org/s/sae/miceco.html
+Swiss Journal of Economics and Statistics|https://ideas.repec.org/s/ses/arsjes.html
+Swiss Journal of Economics and Statistics|https://ideas.repec.org/s/spr/sjecst.html
+The Forum for Social Economics|https://ideas.repec.org/s/spr/fosoec.html
+The Forum for Social Economics|https://ideas.repec.org/s/taf/fosoec.html
+Tijdschrift Voor Economische en Sociale Geografie|https://ideas.repec.org/s/bla/tvecsg.html
+
+#The Journal of Retirement
+#Natural Resources Journal
+#NETNOMICS: Economic Research and Electronic Networking
+# #Journal of Economic and Financial Sciences
+#Japanese Political Economy
+#Jahrbucher fur Nationalokonomie und Statistik
+#International Journal of Ecological Economics and Statistics
+#Aquaculture, Economics and Management
+#Advances in Austrian Economics
+#Review of World Economics
+#Review of Law and Economics
+#Journal of Statistical Planning and Inference
+#Journal of Agrarian Change
+#Econ Journal Watch
+#Annals of Applied Statistics
+#Advances in Econometrics
+#Economica
+#Annals of Statistics
+#Journal of Applied Probability
+#SERIEs
+# Quantitative and Qualitative Analysis in Social Sciences
+# Quantitative Finance and Economics
+# Quarterly Journal of Austrian Economics
+# Statistical Analysis and Data Mining
+# Journal of Economics/ Zeitschrift fur Nationalokonomie
+# Journal of Economic Cooperation and Development
+
+
+
+

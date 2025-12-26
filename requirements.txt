@@ -1,0 +1,7 @@
+streamlit==1.11.1
+numpy
+pandas
+altair==4.2.2
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+tqdm>=4.66.1
